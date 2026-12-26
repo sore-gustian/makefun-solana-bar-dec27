@@ -18,3 +18,5 @@ about 188 USDC on 10,000 against buy-and-hold's -858 USDC, beating the
 baseline in 8 of 11 rolling 72-hour slices; on a mirrored uptrend replay
 of the same bars it made about +735 USDC. Deterministic, offline, run with
 `node main.ts` over the bars-replay/v1 protocol via the vendored SDK.
+
+Entered in the [make.fun bounty](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9).
